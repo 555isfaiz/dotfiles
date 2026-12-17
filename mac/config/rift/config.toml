@@ -39,10 +39,16 @@
 "Command + Shift + Right" = { resize_window_grow = "horizontal" }
 "Command + Shift + Down" = { resize_window_shrink = "vertical" }
 "Command + Shift + Up" = { resize_window_grow = "vertical" }
+"Meta + F1" = { set_workspace_layout = { mode = "traditional" } }
+"Meta + F2" = { set_workspace_layout = { mode = "bsp" } }
+"Meta + F3" = { set_workspace_layout = { mode = "stack" } }
+"Meta + F4" = { set_workspace_layout = { mode = "master_stack" } }
+"Meta + F6" = { set_workspace_layout = { mode = "scrolling" } }
+"Meta + F7" = { set_workspace_layout = { mode = "floating" } }
 
 
 [settings.layout]
-mode = "scrolling"
+mode = "traditional"
 
 [settings.layout.stack]
 default_orientation = "perpendicular"
@@ -60,6 +66,7 @@ vertical = 12.0
 [settings]
 animate = true
 default_disable = false
+focus_follows_mouse = false
 
 [settings.drag_drop]
 enabled = true
