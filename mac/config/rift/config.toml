@@ -98,3 +98,4 @@ horiz_placement = "top"
 [virtual_workspaces]
 enabled = true
 default_workspace_count = 9
+mode = "per_display"
